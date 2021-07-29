@@ -20,3 +20,12 @@
 
 `openssl pkcs12 -export -in deccanherald.crt -inkey deccanherald.key -out springbootv1.p12 -name springboot`
 
+# Postgres
+1. https://www.postgresql.org/download/linux/ubuntu/
+1. https://support.plesk.com/hc/en-us/articles/115003321434-How-to-enable-remote-access-to-PostgreSQL-server-on-a-Plesk-server-
+1. https://stackoverflow.com/questions/17770329/cannot-connect-to-postgresql-remotely-on-amazon-ec2-instance-using-pgadmin
+1. https://stackoverflow.com/questions/42653690/psql-could-not-connect-to-server-no-such-file-or-directory-5432-error
+1. https://medium.com/coding-blocks/creating-user-database-and-adding-access-on-postgresql-8bfcd2f4a91e
+
+
+
